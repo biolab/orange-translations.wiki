@@ -1,0 +1,1 @@
+- [Priporočila za prevajanje v slovenščino](https://github.com/biolab/orange-translations/wiki/Priporo%C4%8Dila-za-prevajanje-v-sloven%C5%A1%C4%8Dino)
