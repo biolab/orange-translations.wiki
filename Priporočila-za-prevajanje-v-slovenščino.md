@@ -8,3 +8,7 @@ V primerih, ko Orange javi, da je izvedel določeno operacijo, uporabljamo kar p
 - distance metric: razdalja
 - scale: razpon
 - linkage: razdalja med gručami
+
+## Odločitve
+
+Imamo *splash screen* in *welcome screen*. Prevedel sem ju kot *pozdravno okno* in *začetno okno*, v tem vrstnem redu. Sicer je "welcome" bolj dobesedno pozdrav, vendar je "splahs" v resnici pozdravček, "welcome" pa je tam, kjer začnemo delati.
